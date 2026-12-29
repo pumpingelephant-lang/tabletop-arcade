@@ -1,0 +1,24 @@
+[
+  {
+    "fps": 33.0189925245001,
+    "frames": 195,
+    "median_ms": 29.813,
+    "mode": "On foot",
+    "p95_ms": 37.809,
+    "peak_draw_calls": 140,
+    "peak_primitives": 33155,
+    "seconds": 5.905692,
+    "viewport": "(960, 540)"
+  },
+  {
+    "fps": 43.6741633381012,
+    "frames": 561,
+    "median_ms": 21.767,
+    "mode": "Driving",
+    "p95_ms": 32.317,
+    "peak_draw_calls": 144,
+    "peak_primitives": 33320,
+    "seconds": 12.845123,
+    "viewport": "(960, 540)"
+  }
+]

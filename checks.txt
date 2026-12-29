@@ -1,0 +1,34 @@
+PASS free orbit by touch
+PASS idle position stable
+PASS too far to enter
+PASS reach pickup
+PASS parcel picked up
+PASS pause freezes mission
+PASS offline credits
+PASS resume
+PASS enter with parcel
+PASS safe dismount
+PASS reverse
+PASS no high speed exit
+PASS clock expires
+PASS restart after loss
+PASS finish by car with simulated multitouch
+Final position (48.92409, 0.004, -34.17767) remaining 61.6833333333341
+PASS finish entirely on foot
+PASS building collision
+0 failures
+
+Android release checks
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+package: name='io.packlens.tidepost' versionCode='1' versionName='1.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+sdkVersion:'24'
+targetSdkVersion:'36'
+application-label:'Tidepost'
+native-code: 'arm64-v8a'
